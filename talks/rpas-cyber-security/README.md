@@ -40,8 +40,12 @@ python3 tools/render_slides.py talks/rpas-cyber-security               # HTML in
 python3 tools/render_slides.py talks/rpas-cyber-security --format pdf  # PDF into build/
 ```
 
-Copy `build/talks/rpas-cyber-security/slides.html` and `slides.pdf` back
-into this folder to publish them through GitHub Pages.
+You don't need to do this to publish. The Render slides workflow in
+`.github/workflows/` renders this folder's `slides.html` and `slides.pdf`
+on GitHub whenever `slides.md`, `script.md` or the assets change on main,
+and commits them for GitHub Pages. To render by hand instead, copy
+`build/talks/rpas-cyber-security/rpas-cyber-security.html` and `.pdf` into
+this folder as `slides.html` and `slides.pdf`.
 
 The fonts (Space Grotesk, IBM Plex Sans, JetBrains Mono) load from Google
 Fonts, so present from a machine with internet access or the slides fall
