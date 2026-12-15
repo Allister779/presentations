@@ -5,9 +5,28 @@ talk has its slides, its speaker notes, and a README that stands on its
 own, with links and the source of every number on the slides. The decks
 play in the browser with their animations running.
 
+This copy is a fork of
+[andyp1per/presentations](https://github.com/andyp1per/presentations),
+with lessons on RPAS operations added alongside the original talks.
+
 ## Talks
 
 Newest first.
+
+### Cyber Security for Internet-Linked RPAS Operations
+
+Lesson module, December 2026.
+
+When the command-and-control link runs over cellular or satellite, the
+network becomes part of the aircraft. Where cyber fits in CARs Part IX and
+Standard 922, the threats to a docked or remote operation, MAVLink 2
+signing and encryption, and how to respond when a link may be compromised.
+Compares a DJI Dock with ArduPilot and Rpanion-server.
+
+[Play the slides](https://allister779.github.io/presentations/talks/rpas-cyber-security/slides.html)
+| [PDF](talks/rpas-cyber-security/slides.pdf)
+| [Instructor notes](talks/rpas-cyber-security/script.md)
+| [About the lesson](talks/rpas-cyber-security/)
 
 ### Learning to Fly Freestyle
 
